@@ -3,14 +3,13 @@ import os
 
 ENTRY = (
     "Thank you for your email. I am out of the office, asleep in the 3 p.m. "
-    "sunbeam on your keyboard, and will not check messages until after my "
-    "nap. For urgent matters, shake the treats jar twice; everything else "
-    "can wait until the human is allowed back at the desk."
+    "sunbeam on your keyboard until after my nap. For urgent matters, "
+    "shake the treats jar twice; human may return to the desk later."
 )
 
 
 def main():
-    assert 1 <= len(ENTRY) <= 280, "entry must be 1-280 characters"
+    assert 1 <= len(ENTRY) <= 200, "entry must be 1-200 characters"
     assert "\n" not in ENTRY, "entry must be one paragraph"
     assert "nap" in ENTRY and "treats" in ENTRY, "must mention nap and treats"
     assert len(ENTRY.encode("utf-8")) <= 2048, "entry file must be at most 2 KB"
